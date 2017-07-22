@@ -1,0 +1,3 @@
+Im Interaktionsdiagramm ist schematisch dargestellt, wie die verschiedenen Komponenten für AI in einer Unity-Szene zusammen arbeiten. Die BT-Steuerungsdatei enthält die wesentlichen Sequenzen des _Behaviour Tree_ und der _FSM_. Von ihr wird der entsprechende **[Task]** der Task-Implementation aufgerufen (C#-Implementation). Diese AI-Steuerungsdatei ruft für den entsprechenden Character die jeweilige Animation auf, die vom AnimationController abgespielt wird.
+
+[[https://github.com/UKirsche/DemoMidgardScenes/blob/master/Resources/images/Interaction.png]]
