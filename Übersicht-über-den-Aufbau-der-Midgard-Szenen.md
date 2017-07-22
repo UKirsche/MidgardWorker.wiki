@@ -1,2 +1,2 @@
-Hier wird festgehalten, welche Elemente zum Erstellen einer Midgard Szene wichtig sind. Das Grundprinzip eines einfachen Midgard-Blended Spiels erfordert, dass der Spieler seine Umwelt manipulieren kann
-/Users/kirschle/Desktop/img_midgard_principle.jpg
+Hier wird festgehalten, welche Elemente zum Erstellen einer Midgard Szene wichtig sind. Das Grundprinzip eines einfachen Midgard-Blended Spiels erfordert, dass der Spieler seine Umwelt manipulieren kann. Folgendes Bild zeigt das Grundprinzip:
+
