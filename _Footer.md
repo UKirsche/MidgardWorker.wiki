@@ -1,0 +1,1 @@
+[[https://github.com/UKirsche/DemoMidgardScenes/blob/master/Resources/images/img_midgard_principle.jpg]]
