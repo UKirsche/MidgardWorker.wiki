@@ -1,0 +1,7 @@
+Die AI wird mit Hilfe von [Panda BT](http://www.pandabehaviour.com/?page_id=23#Overview) gesteuert: 
+>Behaviour Tree is an AI technique used in modern video games where the behaviour of an entity is described as a tree composed of an hierarchy of actions. As a whole, the tree is a single action recursively composed of sub-actions. For instances the action &#8220;Frying an egg&#8221; consists of the sub-actions: &#8220;Warming up a pan&#8221;, &#8220;Breaking the egg&#8221;, &#8220;Dump the egg content into the pan&#8221; and &#8220;Wait for 5 minutes&#8221;. The sub-action &#8220;Warming up a pan&#8221; consists of &#8220;Take a pan&#8221;, &#8220;Place it on the fire pit&#8221;, &#8220;Lit the fire pit&#8221; and &#8220;Wait for 2 minutes&#8221; and so on&#8230; which is intuitive to define. Also, due to this hierarchical nature, Behaviour Tree is an ideal tool for building <strong>scalable logic</strong>
+
+ Die folgende Abbildung zeigt im Stile eines kleinen Aktivitätsdiagramms wie die Interaktion von einem Spieler und einem NPC in MiCoRo-Szenen entsteht.
+[[https://github.com/UKirsche/DemoMidgardScenes/blob/master/Resources/images/KI.jpg]]
+
+Wie oben mittels der Panda-Beschreibung skizziert, 
