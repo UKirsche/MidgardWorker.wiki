@@ -4,3 +4,5 @@ Hier wird festgehalten, welche Elemente zum Erstellen einer Midgard Szene wichti
 Damit anschließend Aktionen entstehen wird mit PandaBT gearbeitet:
 [[https://github.com/UKirsche/DemoMidgardScenes/blob/master/Resources/images/img_midgard_principle2.jpg]]
 
+Durch die Interaktion stehen dem Spieler folgende Möglichkeiten zur Verfügung:
+[[https://github.com/UKirsche/DemoMidgardScenes/blob/master/Resources/images/img_midgard_principle3.jpg]]
