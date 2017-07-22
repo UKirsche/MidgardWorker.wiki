@@ -4,4 +4,7 @@ Die AI wird mit Hilfe von [Panda BT](http://www.pandabehaviour.com/?page_id=23#O
  Die folgende Abbildung zeigt im Stile eines kleinen Aktivitätsdiagramms wie die Interaktion von einem Spieler und einem NPC in MiCoRo-Szenen entsteht.
 [[https://github.com/UKirsche/DemoMidgardScenes/blob/master/Resources/images/KI.jpg]]
 
-Wie oben mittels der Panda-Beschreibung skizziert, 
+Wie oben mittels der Panda-Beschreibung skizziert, stehen dem NPC beim Hit seines Capsule Colliders verschiedenste  zu definierende Möglichkeiten der Handlung offen. Ein typisches Beispiel sieht so aus:
+>Im Normalfall wird ein NPC nicht unterbrochen (FSM: Interrupt). In diesem Fall geht der NPC seiner Standardbeschäftigung nach, von der nur einfachheitshalber nur 1 vorhanden ist. In diesem Fall bspw. der <strong>STATE Work</strong>. Dieser gliedert sich in Unteraktivitäten, die etwas Zeit benötigen: Manchmal steht der NPC nur rum (<strong>IDLE</strong>), oder er latscht rum (<strong>WALK</strong>) oder er arbeitet am Feld (<strong>Arbeiten</strong>). Falls eine Sequenz abgeschlossen ist, geht es wieder von vorne los.<br>Wird der NPC <i>kollidiert</i>, dann unterbricht er seine bisherige Beschäftigung unverzüglich und durchläuft die States die die FSM für <b>INTERRUPT</b> vorsieht
+[[https://github.com/UKirsche/DemoMidgardScenes/blob/master/Resources/images/BehaviourTreeBaum.png]]
+
