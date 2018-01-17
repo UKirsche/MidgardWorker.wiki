@@ -1,0 +1,1 @@
+**MiCoRo** wurde zum vernetzten Spiele v.a. auf **Photon** aufbauend entwickelnd. Dort wurden die Beispiele ausgeschlachtet, um die ersten Spieleszenen zu erzeugen. 
