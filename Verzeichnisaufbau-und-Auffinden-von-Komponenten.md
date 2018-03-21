@@ -9,3 +9,12 @@ Detailliert:
 (PhotonView-Script sowie weitere Chat-Skripte von Photon: InChat, ConnectAndJoin, StatusShow und: DemoRGPMovement-Skript: wesentlich zum erzeugen des UMA-Avatars im Netzwerk), UMA_DCS (Enthält alle UMA-notwendigen Libs und Skripte)
 
 - DemoRGPMovement: UMARPG-Prefab in Resources (gespeicherter Prefab aus UMA, der wichtige Skripte zur Steuerung und Synchronisation enthält) und DemoRPGMovement sowie ThirdPersonNetworkController.
+
+
+**Aufbau neuer Szenen mit AI etc. wie aus DemoWorker**
+Alle notwendigen Prefabs liegen in Demoworker: 
+- NPCs
+- Scripts (für Netzwerk)
+- UMADCS und UMARPG (ohne Netzwerk)
+- FreeLookCameraRig (hier bitte den UMARPG als Target zuordnen)
+- DialogCanvas für statische und dynamische Dialoge
