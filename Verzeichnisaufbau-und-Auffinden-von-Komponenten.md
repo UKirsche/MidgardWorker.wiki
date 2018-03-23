@@ -8,7 +8,8 @@ Detailliert:
 - DemoWorker: Alle 3d-Modelle sowie NPC und AI-Skripte. Wesentliche Gameobjekte sind noch *Scripts*:
 (PhotonView-Script sowie weitere Chat-Skripte von Photon: InChat, ConnectAndJoin, StatusShow und: DemoRGPMovement-Skript: wesentlich zum erzeugen des UMA-Avatars im Netzwerk), UMA_DCS (Enthält alle UMA-notwendigen Libs und Skripte)
 
-- DemoRGPMovement: UMARPG-Prefab in Resources (gespeicherter Prefab aus UMA, der wichtige Skripte zur Steuerung und Synchronisation enthält) und DemoRPGMovement sowie ThirdPersonNetworkController.
+- DemoRGPMovement: UMARPG-Prefab in Resources (gespeicherter Prefab aus UMA, der wichtige Skripte zur Steuerung und Synchronisation enthält) und DemoRPGMovement sowie ThirdPersonNetworkController. DemoRPGMovement instanziiert das PlayerGO an die gewollte Position (s. Spawnpoint)
+
 
 
 **Aufbau neuer Szenen mit AI etc. wie aus DemoWorker**
