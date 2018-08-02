@@ -1,6 +1,8 @@
 [[https://github.com/UKirsche/DemoMidgardScenes/blob/master/Resources/images/Micoro_2018-08-01.png]]
+Das Grundprinzip der Spielwelt-Interaktion ist fertig.
 
 [[https://github.com/UKirsche/DemoMidgardScenes/blob/master/Resources/images/Micoro_2018-08-02.png]]
+Das Grundprinzip der Charakterverwaltung ist fertig und soll erweitert werden.
 
 [[https://github.com/UKirsche/DemoMidgardScenes/blob/master/Resources/images/Micoro_2018-08-03.png]]
 
