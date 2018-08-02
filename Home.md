@@ -6,4 +6,4 @@ In diesem Wiki wird folgendes erläutert:
 
 ---
 
-* [Pflichtenheft August 2018](https://github.com/UKirsche/MidgardWorker/wiki/Pflichtenheft-und-Stand-08.18)
+* [Backlog August 2018](https://github.com/UKirsche/MidgardWorker/wiki/Pflichtenheft-und-Stand-08.18)
