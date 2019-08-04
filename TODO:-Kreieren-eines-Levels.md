@@ -5,6 +5,7 @@ Das Spiel besteht wie schon beschrieben aus der Interaktion mit der Spielwelt (s
 
 ### Platzieren statischer Info-Objekte
 Ein statische Info-Objekt ist erstmal nur ein Primitive `Capsule` oder `Sphere`.  `Material`, `Filter` sowie `Renderer` sind zu löschen. Einzufügen sind die 2 Skripte:
-- `CapsuleColliderInfo.cs`
-- `ArtifactDialogManager.cs`
+- `CapsuleColliderInfo.cs`: Dieses implementiert die TriggerEvents für das Capsule-Objekt und öffnet und schließt das statische DialogFenster (DialogCanvasStatic)
+- `ArtifactDialogManager.cs`: Hat folgende Responsibilities:
+
 
